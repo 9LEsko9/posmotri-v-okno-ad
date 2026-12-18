@@ -238,6 +238,13 @@ ol {
   white-space: nowrap;
 }
 
+.content__card-link:hover .content__video-card-title,
+.content__card-link:focus-visible .content__video-card-title {
+  letter-spacing: -0.02em;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
 .content__video-card-description {
   display: -webkit-box;
   overflow: hidden;
